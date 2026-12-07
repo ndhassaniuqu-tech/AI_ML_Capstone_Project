@@ -1,0 +1,51 @@
+{
+  "true_max": 0.33228126916840567,
+  "true_argmax": [
+    16.400000000000002,
+    16.75
+  ],
+  "budget": 30,
+  "seeds": 10,
+  "results": {
+    "matern-ei-0.0": {
+      "mean_final_regret": 0.055652676955854116,
+      "std_final_regret": 0.07301212339896232,
+      "success_rate_regret_lt_0.02": 0.5
+    },
+    "matern-ei-0.01": {
+      "mean_final_regret": 0.02799651504147459,
+      "std_final_regret": 0.03564825464261982,
+      "success_rate_regret_lt_0.02": 0.6
+    },
+    "matern-ei-0.1": {
+      "mean_final_regret": 0.021664915189741358,
+      "std_final_regret": 0.01717520798040515,
+      "success_rate_regret_lt_0.02": 0.5
+    },
+    "rbf-ei-0.01": {
+      "mean_final_regret": 0.053884092889732685,
+      "std_final_regret": 0.07984295768067567,
+      "success_rate_regret_lt_0.02": 0.5
+    },
+    "matern-ucb-1.0": {
+      "mean_final_regret": 0.0841694312278461,
+      "std_final_regret": 0.09531846146271537,
+      "success_rate_regret_lt_0.02": 0.5
+    },
+    "matern-ucb-2.0": {
+      "mean_final_regret": 0.04630777817134901,
+      "std_final_regret": 0.07426133625999272,
+      "success_rate_regret_lt_0.02": 0.6
+    },
+    "matern-ucb-4.0": {
+      "mean_final_regret": 0.024417974628536426,
+      "std_final_regret": 0.021879511163722935,
+      "success_rate_regret_lt_0.02": 0.6
+    },
+    "random-search": {
+      "mean_final_regret": 0.10117742891489052,
+      "std_final_regret": 0.06473487273226065,
+      "success_rate_regret_lt_0.02": 0.0
+    }
+  }
+}
